@@ -41,6 +41,7 @@ export class ViagemService {
     }
 
     async create(Viagem: Viagem): Promise<Viagem> {
+        
         return await this.viagemRepository.save(Viagem);
     }
 

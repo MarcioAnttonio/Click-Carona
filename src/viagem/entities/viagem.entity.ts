@@ -14,9 +14,6 @@ export class Viagem {
     enderecoDesembarque: string;
 
     @Column()
-    tempoViagem: number;
-
-    @Column()
     distanciaViagem: number;
 
     @ManyToOne(() => Usuario, (usuario) => usuario.viagens, { onDelete: 'CASCADE' })
